@@ -13,7 +13,7 @@ H2O restart 입니다.
 * LibreOffice를 PC에 설치합니다.  [다운로드](https://www.libreoffice.org/download/download-libreoffice/) 
 * 같은 버전의 LibreOffice SDK를 다운로드하여 설치합니다. 
 * ![image](https://user-images.githubusercontent.com/114871013/231746457-400fa378-a6bf-40ea-8ee0-7cc400bd19eb.png)
-* Eclipse 에서  LibreOffice 와 LibreOffice SDK 경로를 설정합니다.
+* Eclipse Preference에서  LibreOffice 와 LibreOffice SDK 경로를 설정합니다.
 * ![image](https://user-images.githubusercontent.com/114871013/231747785-aca2b9cb-19e0-4f5e-8328-3a6ab07420ab.png)
 
 
