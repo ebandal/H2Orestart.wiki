@@ -10,7 +10,7 @@ H2O restart 입니다.
 * Eclipse를 설치합니다.  2019-09 부터 2023-03 까지 모두 가능합니다.
 * Elipse Marketplace 에서  LOEclipse를 검색하여 설치하고, Eclipse를 restart 합니다.
 * ![image](https://user-images.githubusercontent.com/114871013/231745055-09dc1314-59c6-4e19-b391-a72f0879c2dd.png)
-* LibreOffice PC에 설치합니다.  [다운로드](https://www.libreoffice.org/download/download-libreoffice/) 
+* LibreOffice를 PC에 설치합니다.  [다운로드](https://www.libreoffice.org/download/download-libreoffice/) 
 * 같은 버전의 LibreOffice SDK를 다운로드하여 설치합니다. 
 * ![image](https://user-images.githubusercontent.com/114871013/231746457-400fa378-a6bf-40ea-8ee0-7cc400bd19eb.png)
 * Eclipse 에서  LibreOffice 와 LibreOffice SDK 경로를 설정합니다.
