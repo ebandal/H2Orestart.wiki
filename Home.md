@@ -20,7 +20,8 @@ H2O restart 입니다.
 ## 실행하기
 * 프로젝트를 선택하고, Run As 에서  LibreOffice Extension 을 선택합니다.
 * ![image](https://user-images.githubusercontent.com/114871013/231748220-154cb421-7e78-4dde-bc2e-c27bf68d1904.png)
-
+* 확장관리자에 H2O restart 설치된 상태로 LibreOffice가 실행됩니다.
+* ![image](https://user-images.githubusercontent.com/114871013/231749670-160eec96-ae46-4163-b97f-bf76873a3424.png)
 
 
 
