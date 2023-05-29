@@ -1,3 +1,15 @@
+# v0.5.5
+* adjust weight values for line spacing, character space.
+* add implementation of LINE_BREAK in paragraph from hwpx
+* add implementation of tab in paragraph from hwpx
+<table width="50%">
+ <tr><th>origin view of HWPX (과학기술정보통신부 2/15 보도자료)</th><th>H2O restart view of v0.5.4</th><th>H2O restart view of v0.5.5</th></tr>
+ <tr><td><img src="https://github.com/ebandal/H2Orestart/assets/114871013/eb4c27cb-a10d-4e85-b4e7-778ba2674ac3"/></td>
+     <td><img src="https://github.com/ebandal/H2Orestart/assets/114871013/12283ea9-84ce-44b7-a153-c14352218c03"/></td>
+     <td><img src="https://github.com/ebandal/H2Orestart/assets/114871013/2bd874ee-703b-42ac-a253-f9344f476537"/></td>
+</tr>
+</table>
+
 # v0.5.4
 * fix crashes while coverting.
 * add implementation of hwpx attributes
