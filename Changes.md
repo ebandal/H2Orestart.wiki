@@ -1,5 +1,6 @@
 # v0.5.5
 * adjust weight values for line spacing, character space.
+* align table as of paragraph if table treated as character.
 * add implementation of LINE_BREAK in paragraph from hwpx
 * add implementation of tab in paragraph from hwpx
 <table width="50%">
