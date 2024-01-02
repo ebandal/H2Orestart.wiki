@@ -1,7 +1,8 @@
 ## H2O restart
 
 한컴오피스의 한글파일을 LibreOffice에서 읽을 수 있는 확장 바이너리입니다.
-<img style="width:500px;" src="https://github.com/ebandal/H2Orestart/assets/114871013/21f3e0d9-cdef-41e4-bfe5-0ec21efa5237"/>
+
+<img width="500" src="https://github.com/ebandal/H2Orestart/assets/114871013/21f3e0d9-cdef-41e4-bfe5-0ec21efa5237"/>
 
 바이너리를 다운로드 받아서 LibreOffice를 실행시키고, "확장 관리자"에서 추가를 하면 됩니다.
 
@@ -15,6 +16,11 @@ hwpx파일을 OpenDocumentText (ODT)형식으로 변환 할 수 있습니다.
 
 * 확장 바이너리의 사용은 무료이며, 자유롭게 사용하시면 됩니다.
 * 오류나 불편사항은 이 github의 issue에 등록해주시면 주기적으로 개선하겠습니다.
+
+
+## 전제조건(prerequisites)
+java로 제작된 확장이라  jre가 설치된 머신에서 설치 및 구동됩니다. java8 버전으로 빌드되었으므로 1.8.0이상의 jre에서 동작합니다.
+<img width="598" alt="image" src="https://github.com/ebandal/H2Orestart/assets/114871013/7ec600c4-7595-47b4-bdf5-546186418e4b">
 
 
 ## 버전정보
