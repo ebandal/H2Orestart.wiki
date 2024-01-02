@@ -19,7 +19,9 @@ hwpx파일을 OpenDocumentText (ODT)형식으로 변환 할 수 있습니다.
 
 
 ## 전제조건(prerequisites)
-java로 제작된 확장이라  jre가 설치된 머신에서 설치 및 구동됩니다. java8 버전으로 빌드되었으므로 1.8.0이상의 jre에서 동작합니다.
+* java로 제작된 확장이라  jre가 설치된 머신에서 설치 및 구동됩니다. 
+* java8 버전으로 빌드되었으므로 1.8.0이상의 jre에서 동작합니다.
+
 <img width="598" alt="image" src="https://github.com/ebandal/H2Orestart/assets/114871013/7ec600c4-7595-47b4-bdf5-546186418e4b">
 
 
