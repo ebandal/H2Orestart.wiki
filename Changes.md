@@ -1,3 +1,13 @@
+# v0.7.0
+<table width="50%">
+ <tr><th>HWP</th><th>H2O restart v0.6.8</th><th>H2O restart v0.7.0</th></tr>
+ <tr><td><img src="https://github.com/user-attachments/assets/559f2a1e-dc58-4f7a-bff0-81bd082031cc"/></td>
+     <td><img src="https://github.com/user-attachments/assets/f9d6a801-568f-4107-bb9c-9d1ea9639e9e"/></td>
+     <td><img src="https://github.com/user-attachments/assets/87b238d6-8d52-4b9b-8d0a-8aefd70c6bed"/></td>
+</tr>
+</table>
+
+
 # v0.5.5
 * adjust weight values for line spacing, character space.
 * align table as of paragraph if table treated as character.
